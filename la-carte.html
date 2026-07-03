@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Carte — Le Castan, Bordeaux</title>
+  <meta name="description" content="Carte de brasserie, crêpes & glaces artisanales, et cave à vins du Castan à Bordeaux.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="nav" role="navigation">
+    <a href="index.html" class="nav-logo">Castan</a>
+    <ul class="nav-links">
+      <li><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a></li>
+      <li><a href="la-carte.html" class="active"><span class="fr">La Carte</span><span class="en">Menu</span></a></li>
+      <li><a href="notre-histoire.html"><span class="fr">Notre Histoire</span><span class="en">Our Story</span></a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-lang">
+        <button class="btn-lang active" data-lang="fr">FR</button>
+        <span class="lang-sep">|</span>
+        <button class="btn-lang" data-lang="en">EN</button>
+      </div>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Page header -->
+  <header class="page-header">
+    <div class="ornement"><span>✦</span></div>
+    <h1 class="page-header-titre">
+      <span class="fr">La Carte</span>
+      <span class="en">The Menu</span>
+    </h1>
+    <p class="page-header-sous">
+      <span class="fr">Tous nos prix sont TTC &nbsp;·&nbsp; Service compris &nbsp;·&nbsp; Allergènes consultables au bar</span>
+      <span class="en">All prices include VAT &nbsp;·&nbsp; Service included &nbsp;·&nbsp; Allergens available at the bar</span>
+    </p>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="tabs-nav" role="tablist" aria-label="Sections de la carte">
+    <button class="tab-btn active" data-tab="brasserie" role="tab" aria-selected="true">
+      <span class="fr">Brasserie</span><span class="en">Brasserie</span>
+    </button>
+    <button class="tab-btn" data-tab="crepes" role="tab" aria-selected="false">
+      <span class="fr">Crêpes &amp; Glaces</span><span class="en">Crêpes &amp; Ice Cream</span>
+    </button>
+    <button class="tab-btn" data-tab="vins" role="tab" aria-selected="false" id="vins">
+      <span class="fr">Vins</span><span class="en">Wines</span>
+    </button>
+  </nav>
+
+  <!-- ── Tab Brasserie ── -->
+  <div id="brasserie" class="tab-panel active s-pale" role="tabpanel">
+    <div class="menu-section">
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre">
+          <span class="fr">Plats</span><span class="en">Main dishes</span>
+        </h2>
+        <div class="menu-list">
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Croque Monsieur</p>
+              <p class="menu-desc"><span class="fr">À la parisienne, fait maison</span><span class="en">Parisian style, homemade</span></p>
+            </div>
+            <span class="menu-prix">9,80 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Croque Monsieur &amp; Salade verte</p>
+              <p class="menu-desc"><span class="fr">À la parisienne, fait maison</span><span class="en">Parisian style, homemade</span></p>
+            </div>
+            <span class="menu-prix">14,70 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Lasagne</p>
+              <p class="menu-desc"><span class="fr">Servi avec salade verte</span><span class="en">Served with green salad</span></p>
+            </div>
+            <span class="menu-prix">15,60 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom"><span class="fr">Bol de Frites</span><span class="en">French Fries</span></p>
+            <span class="menu-prix">5,60 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom"><span class="fr">Bol de Frites &amp; Saucisses</span><span class="en">French Fries &amp; Vienna Sausage</span></p>
+            <span class="menu-prix">6,20 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre">
+          <span class="fr">Petites faims &amp; Tapas</span><span class="en">Small bites &amp; Tapas</span>
+        </h2>
+        <div class="menu-list menu-grid2">
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Acras de Morue</p>
+              <p class="menu-desc"><span class="fr">Beignets de morue créole</span><span class="en">Creole cod fritters</span></p>
+            </div>
+            <span class="menu-prix">6,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Las Rabas</p>
+              <p class="menu-desc"><span class="fr">Encornets frits</span><span class="en">Breaded squid</span></p>
+            </div>
+            <span class="menu-prix">6,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Beignets de Crevettes à l'ail</span><span class="en">Shrimp Fritters with garlic</span></p>
+            </div>
+            <span class="menu-prix">6,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Croquettas</p>
+              <p class="menu-desc"><span class="fr">Jambon serrano, piment d'Espelette</span><span class="en">Serrano ham, Espelette chili</span></p>
+            </div>
+            <span class="menu-prix">6,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Paté artisanal</span><span class="en">Artisanal pâté</span></p>
+              <p class="menu-desc"><span class="fr">Basque au piment d'Espelette</span><span class="en">Basque style with Espelette chili</span></p>
+            </div>
+            <span class="menu-prix">6,60 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Salade verte</span><span class="en">Green salad</span></p>
+              <p class="menu-desc"><span class="fr">Accompagnée de noix</span><span class="en">Served with walnuts</span></p>
+            </div>
+            <span class="menu-prix">4,90 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Salades</span><span class="en">Salads</span></h2>
+        <div class="menu-list">
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Salade Crétoise</p>
+              <p class="menu-desc"><span class="fr">Jambon de pays, fromage de brebis, tomates, poivrons marinés, échalotes, olives noires</span><span class="en">Cured ham, sheep cheese, tomatoes, pickled peppers, shallots, black olives</span></p>
+            </div>
+            <span class="menu-prix">15,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Salade Chèvre Chaud</p>
+              <p class="menu-desc"><span class="fr">Fromage de chèvre sur toast, miel, tomates, poivrons marinés, échalotes, noix</span><span class="en">Goat cheese on toast, honey, tomatoes, pickled peppers, shallots, walnuts</span></p>
+            </div>
+            <span class="menu-prix">15,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Salade César</p>
+              <p class="menu-desc"><span class="fr">Poulet pané, tomates, copeaux de parmesan, croutons</span><span class="en">Breaded chicken, tomatoes, parmesan shavings, croutons</span></p>
+            </div>
+            <span class="menu-prix">17,90 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom">Salade Landaise</p>
+              <p class="menu-desc"><span class="fr">Gésiers de canard, tomates, magrets de canard séchés, croutons, noix</span><span class="en">Duck gizzards, tomatoes, dried duck breast, croutons, walnuts</span></p>
+            </div>
+            <span class="menu-prix">17,90 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Planches</span><span class="en">Sharing boards</span></h2>
+        <div class="menu-list">
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Assiette de Charcuterie</span><span class="en">Charcuterie board</span></p>
+              <p class="menu-desc"><span class="fr">Jambon de pays, saucisson artisanal, chorizo, saucisson à l'ail</span><span class="en">Cured ham, artisanal saucisson, chorizo, garlic sausage</span></p>
+            </div>
+            <span class="menu-prix">14,20 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Assiette de Fromage</span><span class="en">Cheese board</span></p>
+              <p class="menu-desc"><span class="fr">Roquefort, Emmental, Petit Basque, Chèvre, Comté affiné 18 mois</span><span class="en">Roquefort, Emmental, Petit Basque, Goat cheese, Comté aged 18 months</span></p>
+            </div>
+            <span class="menu-prix">14,20 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Boissons</span><span class="en">Drinks</span></h2>
+        <div class="menu-list menu-grid2">
+          <div class="menu-line">
+            <p class="menu-nom">Badoit Rouge <span style="font-weight:400;font-style:italic;font-size:0.85rem;">33cl</span></p>
+            <span class="menu-prix">4,80 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom">Évian <span style="font-weight:400;font-style:italic;font-size:0.85rem;">33cl</span></p>
+            <span class="menu-prix">4,80 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom">Thonon <span style="font-weight:400;font-style:italic;font-size:0.85rem;">75cl</span></p>
+            <span class="menu-prix">5,50 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom">Vals <span style="font-weight:400;font-style:italic;font-size:0.85rem;">75cl, gazeuse</span></p>
+            <span class="menu-prix">5,50 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom"><span class="fr">Vin Rouge / Blanc / Rosé</span><span class="en">Red / White / Rosé wine</span> <span style="font-weight:400;font-style:italic;font-size:0.85rem;">12cl</span></p>
+            <span class="menu-prix">6,20 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom"><span class="fr">Vin d'appellation</span><span class="en">Appellation wine</span> <span style="font-weight:400;font-style:italic;font-size:0.85rem;">12cl</span></p>
+            <span class="menu-prix">7,80 €</span>
+          </div>
+          <div class="menu-line">
+            <p class="menu-nom">Sauternes <span style="font-weight:400;font-style:italic;font-size:0.85rem;">12cl</span></p>
+            <span class="menu-prix">7,80 €</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-note">
+        <span class="fr">Tout ajout ou modification d'ingrédients entraîne un supplément de prix.</span>
+        <span class="en">Any addition or modification of ingredients incurs an additional charge.</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- ── Tab Crêpes & Glaces ── -->
+  <div id="crepes" class="tab-panel s-pale" role="tabpanel">
+    <div class="menu-section">
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Les Crêpes Simples</span><span class="en">Classic Crêpes</span></h2>
+        <div class="menu-list menu-grid2">
+          <div class="menu-line"><p class="menu-nom"><span class="fr">Au Sucre</span><span class="en">Sugar</span></p><span class="menu-prix">4,10 €</span></div>
+          <div class="menu-line"><p class="menu-nom"><span class="fr">Confiture</span><span class="en">Jam</span> <span style="font-style:italic;font-weight:400;font-size:0.85rem;"><span class="fr">fraise / abricot / myrtille</span><span class="en">strawberry / apricot / blueberry</span></span></p><span class="menu-prix">4,40 €</span></div>
+          <div class="menu-line"><p class="menu-nom"><span class="fr">Au Citron</span><span class="en">Lemon</span> <span style="font-style:italic;font-weight:400;font-size:0.85rem;"><span class="fr">sucre et quart de citron</span><span class="en">sugar and lemon wedge</span></span></p><span class="menu-prix">4,40 €</span></div>
+          <div class="menu-line"><p class="menu-nom"><span class="fr">Beurre Sucre</span><span class="en">Butter &amp; Sugar</span></p><span class="menu-prix">4,40 €</span></div>
+          <div class="menu-line"><p class="menu-nom">Miel</p><span class="menu-prix">4,70 €</span></div>
+          <div class="menu-line"><p class="menu-nom">Caramel</p><span class="menu-prix">4,70 €</span></div>
+          <div class="menu-line"><p class="menu-nom">Marron</p><span class="menu-prix">4,70 €</span></div>
+          <div class="menu-line"><p class="menu-nom">Nutella</p><span class="menu-prix">4,90 €</span></div>
+          <div class="menu-line"><p class="menu-nom">Salidou <span style="font-style:italic;font-weight:400;font-size:0.85rem;"><span class="fr">caramel au beurre salé</span><span class="en">salted butter caramel</span></span></p><span class="menu-prix">4,90 €</span></div>
+          <div class="menu-line"><p class="menu-nom">Spéculoos <span style="font-style:italic;font-weight:400;font-size:0.85rem;"><span class="fr">crème de Spéculoos</span><span class="en">Speculoos cream</span></span></p><span class="menu-prix">4,90 €</span></div>
+          <div class="menu-line"><p class="menu-nom"><span class="fr">Sirop d'Érable</span><span class="en">Maple Syrup</span></p><span class="menu-prix">4,90 €</span></div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Les Crêpes Élaborées</span><span class="en">Signature Crêpes</span></h2>
+        <div class="menu-list">
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Pêche</p><p class="menu-desc"><span class="fr">Morceaux de pêche, glace Vanille, coulis fruits rouges, chantilly</span><span class="en">Peach pieces, Vanilla ice cream, red berry coulis, whipped cream</span></p></div>
+            <span class="menu-prix">6,20 €</span>
+          </div>
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Poire</p><p class="menu-desc"><span class="fr">Morceaux de poire, glace Vanille, coulis chocolat, chantilly</span><span class="en">Pear pieces, Vanilla ice cream, chocolate coulis, whipped cream</span></p></div>
+            <span class="menu-prix">6,20 €</span>
+          </div>
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Negresco</p><p class="menu-desc"><span class="fr">Coulis chocolat, amandes grillées, glace Vanille, chantilly</span><span class="en">Chocolate coulis, roasted almonds, Vanilla ice cream, whipped cream</span></p></div>
+            <span class="menu-prix">6,60 €</span>
+          </div>
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Banane Chocolat</p><p class="menu-desc"><span class="fr">Morceaux de banane, glace Vanille, coulis chocolat, chantilly</span><span class="en">Banana pieces, Vanilla ice cream, chocolate coulis, whipped cream</span></p></div>
+            <span class="menu-prix">6,60 €</span>
+          </div>
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Moka</p><p class="menu-desc"><span class="fr">Glace Café, coulis café, chantilly</span><span class="en">Coffee ice cream, coffee coulis, whipped cream</span></p></div>
+            <span class="menu-prix">6,60 €</span>
+          </div>
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Stracciatella</p><p class="menu-desc"><span class="fr">Nutella, glace Stracciatella, chantilly</span><span class="en">Nutella, Stracciatella ice cream, whipped cream</span></p></div>
+            <span class="menu-prix">6,60 €</span>
+          </div>
+          <div class="menu-line">
+            <div><p class="menu-nom">Crêpe Daim</p><p class="menu-desc"><span class="fr">Nutella, glace Vanille, coulis caramel, chantilly</span><span class="en">Nutella, Vanilla ice cream, caramel coulis, whipped cream</span></p></div>
+            <span class="menu-prix">6,60 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Gourmandises &amp; Tartes</span><span class="en">Desserts &amp; Tarts</span></h2>
+        <div class="menu-list">
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Mi-cuit chocolat</span><span class="en">Chocolate fondant</span></p>
+              <p class="menu-desc"><span class="fr">1 boule Caramel beurre salé, éclats de noisettes, chantilly</span><span class="en">1 scoop salted caramel, hazelnut shards, whipped cream</span></p>
+            </div>
+            <span class="menu-prix">7,80 €</span>
+          </div>
+          <div class="menu-line">
+            <div>
+              <p class="menu-nom"><span class="fr">Brioche façon "pain perdu"</span><span class="en">Brioche French toast</span></p>
+              <p class="menu-desc"><span class="fr">1 boule Caramel beurre salé, éclats de noisettes, coulis caramel, chantilly</span><span class="en">1 scoop salted caramel, hazelnut shards, caramel coulis, whipped cream</span></p>
+            </div>
+            <span class="menu-prix">7,80 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Glaces &amp; Sorbets Artisanaux</span><span class="en">Artisan Ice Cream &amp; Sorbets</span></h2>
+        <div class="boules">
+          <div class="boule"><div class="boule-prix">3,00 €</div><div class="boule-label"><span class="fr">1 Boule</span><span class="en">1 Scoop</span></div></div>
+          <div class="boule"><div class="boule-prix">5,30 €</div><div class="boule-label"><span class="fr">2 Boules</span><span class="en">2 Scoops</span></div></div>
+          <div class="boule"><div class="boule-prix">7,30 €</div><div class="boule-label"><span class="fr">3 Boules</span><span class="en">3 Scoops</span></div></div>
+          <div class="boule"><div class="boule-prix">1,50 €</div><div class="boule-label"><span class="fr">+ Chantilly</span><span class="en">+ Whipped Cream</span></div></div>
+        </div>
+        <p style="font-family:var(--font-ui);font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--or-sombre);margin-bottom:12px;">
+          <span class="fr">Saveurs glaces</span><span class="en">Ice cream flavours</span>
+        </p>
+        <p class="saveurs">Vanille, Café, Chocolat, Pistache, Natelloso, Tiramisu, Praliné-Noisette, Caramel beurre salé, Nougat, Bulgare, Rhum-Raisin, Menthe-Chocolat, Banoffee, Stracciatella, Confiture de lait, Spéculoos, Violette</p>
+        <br>
+        <p style="font-family:var(--font-ui);font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--or-sombre);margin-bottom:12px;margin-top:16px;">
+          <span class="fr">Sorbets pur fruit</span><span class="en">Pure fruit sorbets</span>
+        </p>
+        <p class="saveurs">Cassis, Fraise, Abricot, Pêche de vigne, Citron vert</p>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Coupes Glacées — Les Classiques</span><span class="en">Ice Cream Sundaes — The Classics</span> <span style="float:right;font-size:0.9rem;color:var(--or-sombre);">9,40 €</span></h2>
+        <div class="menu-list menu-grid2">
+          <div class="menu-line"><div><p class="menu-nom">Chocolat Liégeois</p><p class="menu-desc"><span class="fr">2 Chocolat, 1 Vanille, coulis chocolat, cranberry, chantilly</span><span class="en">2 Chocolate, 1 Vanilla, chocolate coulis, cranberry, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Café Liégeois</p><p class="menu-desc"><span class="fr">2 Café, 1 Vanille, coulis café, éclats de noisettes, chantilly</span><span class="en">2 Coffee, 1 Vanilla, coffee coulis, hazelnut shards, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Caramel Liégeois</p><p class="menu-desc"><span class="fr">2 Caramel beurre salé, 1 Vanille, coulis caramel, éclats de noisettes, chantilly</span><span class="en">2 Salted caramel, 1 Vanilla, caramel coulis, hazelnut shards, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Dame Blanche</p><p class="menu-desc"><span class="fr">3 Vanille, coulis chocolat, cranberry, chantilly</span><span class="en">3 Vanilla, chocolate coulis, cranberry, whipped cream</span></p></div></div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Coupes Glacées — Les Gourmandes &amp; Fruitées</span><span class="en">Ice Cream Sundaes — Indulgent &amp; Fruity</span> <span style="float:right;font-size:0.9rem;color:var(--or-sombre);">9,80 €</span></h2>
+        <div class="menu-list menu-grid2">
+          <div class="menu-line"><div><p class="menu-nom">Caramiel</p><p class="menu-desc">Nougat, Natelloso, Caramel, <span class="fr">miel, éclats de noisettes, chantilly</span><span class="en">honey, hazelnut shards, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Spéculoos</p><p class="menu-desc">Vanille, Spéculoos, Confiture de lait, <span class="fr">gâteau Spéculoos, éclats de noisettes, crème de Spéculoos, chantilly</span><span class="en">Speculoos cookie, hazelnut shards, Speculoos cream, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Bretonne</p><p class="menu-desc">2 Caramel beurre salé, Vanille, <span class="fr">coulis Salidou, Galet Breton, chantilly</span><span class="en">Salidou coulis, Breton cookie, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Noisetine</p><p class="menu-desc">2 Stracciatella, Natelloso, <span class="fr">Nutella, éclats de noisettes, chantilly</span><span class="en">Nutella, hazelnut shards, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Banana Split</p><p class="menu-desc">Vanille, Chocolat, Fraise, <span class="fr">banane, coulis chocolat, cranberry, chantilly</span><span class="en">banana, chocolate coulis, cranberry, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Pêche Melba</p><p class="menu-desc">2 Vanille, Pêche, <span class="fr">pêche en morceaux, coulis fruits rouges, cranberry, chantilly</span><span class="en">peach pieces, red berry coulis, cranberry, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Poire Belle-Hélène</p><p class="menu-desc">2 Vanille, Chocolat, <span class="fr">poire en morceaux, coulis chocolat, cranberry, chantilly</span><span class="en">pear pieces, chocolate coulis, cranberry, whipped cream</span></p></div></div>
+          <div class="menu-line"><div><p class="menu-nom">Colonel <span style="font-style:italic;font-size:0.85rem;font-weight:400;">— <span class="fr">Alcoolisée</span><span class="en">With alcohol</span></span></p><p class="menu-desc">3 Citron vert, vodka</p></div></div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre">Cidre</h2>
+        <div class="menu-list">
+          <div class="menu-line"><div><p class="menu-nom">Alain Milliat <span style="font-style:italic;font-weight:400;font-size:0.85rem;"><span class="fr">Cidre de Normandie Bio</span><span class="en">Organic Normandy Cider</span> 33cl</span></p></div><span class="menu-prix">6,20 €</span></div>
+          <div class="menu-line"><div><p class="menu-nom">La Mordue Hard Cider <span style="font-style:italic;font-weight:400;font-size:0.85rem;">27,5cl</span></p></div><span class="menu-prix">6,20 €</span></div>
+          <div class="menu-line"><div><p class="menu-nom">Alain Milliat <span style="font-style:italic;font-weight:400;font-size:0.85rem;"><span class="fr">Cidre Brut Bio</span><span class="en">Organic Brut Cider</span> 75cl</span></p></div><span class="menu-prix">18,80 €</span></div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre">Milk-shakes <span style="float:right;font-size:0.9rem;color:var(--or-sombre);">6,40 €</span></h2>
+        <p class="saveurs" style="margin-top:8px;">Vanille &nbsp;·&nbsp; Caramel &nbsp;·&nbsp; Fraise &nbsp;·&nbsp; Noisette</p>
+      </div>
+
+      <p class="menu-note">
+        <span class="fr">Tout ajout ou modification d'ingrédients entraîne un supplément de prix.</span>
+        <span class="en">Any addition or modification of ingredients incurs an additional charge.</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- ── Tab Vins ── -->
+  <div id="vins" class="tab-panel s-pale" role="tabpanel">
+    <div class="menu-section">
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Vins au verre</span><span class="en">Wines by the glass</span></h2>
+        <div class="vins-au-verre">
+          <div class="verre-item">
+            <span class="verre-type"><span class="fr">Rouge / Blanc / Rosé</span><span class="en">Red / White / Rosé</span> 12cl</span>
+            <span class="verre-prix">6,20 €</span>
+          </div>
+          <div class="verre-item">
+            <span class="verre-type"><span class="fr">Vin d'appellation</span><span class="en">Appellation wine</span> 12cl</span>
+            <span class="verre-prix">7,80 €</span>
+          </div>
+          <div class="verre-item">
+            <span class="verre-type">Sauternes 12cl</span>
+            <span class="verre-prix">7,80 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <h2 class="menu-cat-titre"><span class="fr">Vins Rouges</span><span class="en">Red Wines</span></h2>
+
+        <div class="appellation">
+          <p class="appellation-titre">Bordeaux</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Château Lisennes</p><p class="vin-annee">Cuvée Prestige 2018</p></div><span class="vin-prix">23,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Argadens</p><p class="vin-annee">Bordeaux Supérieur 2019</p></div><span class="vin-prix">23,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Margaux</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Château Marsac Seguineau</p><p class="vin-annee">Margaux 2011</p></div><span class="vin-prix">38,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Brio de Cantenac Brown</p><p class="vin-annee">Margaux 2014</p></div><span class="vin-prix">40,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Confidences de Prieuré Lichine</p><p class="vin-annee">Margaux 2014</p></div><span class="vin-prix">44,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">La Dame d'Angludet</p><p class="vin-annee">Margaux 2019</p></div><span class="vin-prix">46,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château du Tertre <em style="font-size:0.8rem;">5e Cru classé</em></p><p class="vin-annee">2006</p></div><span class="vin-prix">62,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Giscours <em style="font-size:0.8rem;">3e Gd Cru classé</em></p><p class="vin-annee">2011</p></div><span class="vin-prix">78,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Alter Ego</p><p class="vin-annee">Margaux 2012</p></div><span class="vin-prix">96,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Saint-Julien</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Pavillon du Glana</p><p class="vin-annee">St Julien 2018</p></div><span class="vin-prix">34,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Duluc de Branaire-Ducru</p><p class="vin-annee">St Julien 2011</p></div><span class="vin-prix">44,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Croix de Beaucaillou</p><p class="vin-annee">St Julien 2011</p></div><span class="vin-prix">54,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Clos du Marquis</p><p class="vin-annee">St Julien 2012</p></div><span class="vin-prix">76,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Pauillac</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Fleur de Pedesclaux</p><p class="vin-annee">Pauillac 2012</p></div><span class="vin-prix">38,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Prélude à Grand-Puy Ducasse</p><p class="vin-annee">Pauillac 2012</p></div><span class="vin-prix">49,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Réserve de la Comtesse</p><p class="vin-annee">2010</p></div><span class="vin-prix">66,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Saint-Estèphe &amp; Haut-Médoc</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Château de Pez</p><p class="vin-annee">St Estephe 2005</p></div><span class="vin-prix">47,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Lestage Simon</p><p class="vin-annee">Haut Médoc 2018</p></div><span class="vin-prix">32,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Citran</p><p class="vin-annee">Haut Médoc 2015</p></div><span class="vin-prix">47,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Pessac-Léognan &amp; Graves</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Château Trébiac</p><p class="vin-annee">Graves 2018</p></div><span class="vin-prix">25,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Crabitey</p><p class="vin-annee">Graves 2017</p></div><span class="vin-prix">28,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Chantegrive</p><p class="vin-annee">Graves 2019</p></div><span class="vin-prix">38,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Demoiselles de Couhins</p><p class="vin-annee">Pessac-Léognan 2019</p></div><span class="vin-prix">38,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château La Louvière</p><p class="vin-annee">Pessac-Léognan 2011</p></div><span class="vin-prix">44,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Haut Bacalan</p><p class="vin-annee">Pessac-Léognan 2009</p></div><span class="vin-prix">52,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château La Garde</p><p class="vin-annee">Pessac-Léognan 2015</p></div><span class="vin-prix">64,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château de Fieuzal <em style="font-size:0.8rem;">Cru Classé</em></p><p class="vin-annee">2012</p></div><span class="vin-prix">78,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Latour Martillac <em style="font-size:0.8rem;">Gd Cru classé</em></p><p class="vin-annee">Pessac-Léognan 2015</p></div><span class="vin-prix">78,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre"><span class="fr">Vins en 50cl</span><span class="en">Wines in 50cl</span></p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Château Puy Laroque</p><p class="vin-annee">Graves 2018</p></div><span class="vin-prix">14,50 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Coucheroy</p><p class="vin-annee">Pessac-Léognan 2017</p></div><span class="vin-prix">22,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Pomerol</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Badine de la Patache</p><p class="vin-annee">Pomerol 2015</p></div><span class="vin-prix">36,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Le Carillon de Rouget</p><p class="vin-annee">Pomerol 2014</p></div><span class="vin-prix">42,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre">Saint-Émilion, Montagne, Lussac</p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Château Fombrauge</p><p class="vin-annee">St Émilion Grand Cru 2010</p></div><span class="vin-prix">46,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Clos de l'Oratoire</p><p class="vin-annee">St Émilion Grand Cru 2011</p></div><span class="vin-prix">52,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre"><span class="fr">Pays d'Aude &amp; Pays d'Oc</span><span class="en">Southern Rhône &amp; Languedoc</span></p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Ch. de Pennautier</p><p class="vin-annee">AOP Cabardès 2015</p></div><span class="vin-prix">26,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château du Ciffre</p><p class="vin-annee">Faugères 2019</p></div><span class="vin-prix">27,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château Trillol</p><p class="vin-annee">Corbières Cucugnan 2014</p></div><span class="vin-prix">27,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">La Croix — Vigne Parcellaire</p><p class="vin-annee">AOP La Livinière Minervois 2013</p></div><span class="vin-prix">48,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Les Pins — Vigne Parcellaire</p><p class="vin-annee">AOP Saint-Chinian 2013</p></div><span class="vin-prix">48,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre"><span class="fr">Vallée du Rhône</span><span class="en">Rhône Valley</span></p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Bio Les Meysonniers</p><p class="vin-annee">Crozes-Hermitage AOC 2015</p></div><span class="vin-prix">39,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre"><span class="fr">Vins de Bourgogne &amp; Mâconnais</span><span class="en">Burgundy &amp; Mâconnais</span></p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Hautes Côtes de Nuit <em style="font-size:0.8rem;">Manuel Olivier</em></p><p class="vin-annee">Bourgogne 2019</p></div><span class="vin-prix">27,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Nuits Saint-Georges <em style="font-size:0.8rem;">Manuel Olivier</em></p><p class="vin-annee">Bourgogne 2013</p></div><span class="vin-prix">58,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Pommard <em style="font-size:0.8rem;">Manuel Olivier</em></p><p class="vin-annee">Bourgogne 2013</p></div><span class="vin-prix">58,00 €</span></div>
+          </div>
+        </div>
+
+        <div class="appellation">
+          <p class="appellation-titre"><span class="fr">Vallée de la Loire</span><span class="en">Loire Valley</span></p>
+          <div class="vins-grid2">
+            <div class="vin-line"><div><p class="vin-nom">Les Charmantes</p><p class="vin-annee">St-Nicolas-de-Bourgueil 2021</p></div><span class="vin-prix">26,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Attitude Pascal Jolivet</p><p class="vin-annee">Loire 2021</p></div><span class="vin-prix">26,00 €</span></div>
+            <div class="vin-line"><div><p class="vin-nom">Château de Vaugaudry</p><p class="vin-annee">Chinon 2019</p></div><span class="vin-prix">28,00 €</span></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-note">
+        <span class="fr">Liste des allergènes consultable au bar &nbsp;·&nbsp; Photos non contractuelles</span>
+        <span class="en">Allergen list available at the bar &nbsp;·&nbsp; Photos non contractual</span>
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">Castan</span>
+      <p class="footer-texte">
+        <span class="fr">5 quai de la Douane &nbsp;·&nbsp; Bordeaux &nbsp;·&nbsp; Ouvert 7j/7</span>
+        <span class="en">5 quai de la Douane &nbsp;·&nbsp; Bordeaux &nbsp;·&nbsp; Open 7 days a week</span>
+      </p>
+      <nav class="footer-nav">
+        <a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a>
+        <a href="la-carte.html"><span class="fr">La Carte</span><span class="en">Menu</span></a>
+        <a href="notre-histoire.html"><span class="fr">Notre Histoire</span><span class="en">Our Story</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

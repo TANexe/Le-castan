@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Castan — Bar & Brasserie, Bordeaux</title>
+  <meta name="description" content="Bar, brasserie et cave à vins au cœur de Bordeaux. Ouvert tous les jours de 10h à 2h, quai de la Douane.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <a href="index.html" class="nav-logo">Castan</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">
+        <span class="fr">Accueil</span><span class="en">Home</span>
+      </a></li>
+      <li><a href="la-carte.html">
+        <span class="fr">La Carte</span><span class="en">Menu</span>
+      </a></li>
+      <li><a href="notre-histoire.html">
+        <span class="fr">Notre Histoire</span><span class="en">Our Story</span>
+      </a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-lang" role="group" aria-label="Langue">
+        <button class="btn-lang active" data-lang="fr" aria-label="Français">FR</button>
+        <span class="lang-sep">|</span>
+        <button class="btn-lang" data-lang="en" aria-label="English">EN</button>
+      </div>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Accueil">
+    <div class="hero-img" style="background-image: url('images/facade.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="fr">Bordeaux, Quai de la Douane</span>
+        <span class="en">Bordeaux, Quai de la Douane</span>
+      </p>
+      <h1 class="hero-title">Le Castan</h1>
+      <p class="hero-tagline">
+        <span class="fr">Bar &nbsp;·&nbsp; Brasserie &nbsp;·&nbsp; Vins</span>
+        <span class="en">Bar &nbsp;·&nbsp; Brasserie &nbsp;·&nbsp; Wines</span>
+      </p>
+      <p class="hero-lieu">
+        <span class="fr">Depuis 1890, au cœur de Bordeaux</span>
+        <span class="en">Since 1890, in the heart of Bordeaux</span>
+      </p>
+      <a href="la-carte.html" class="hero-cta">
+        <span class="fr">Découvrir la carte</span>
+        <span class="en">View the menu</span>
+      </a>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="fr">Découvrir</span>
+      <span class="en">Discover</span>
+    </div>
+  </section>
+
+  <!-- Piliers -->
+  <section class="section s-vert" aria-label="Notre offre">
+    <div class="container">
+      <p class="eyebrow">
+        <span class="fr">Ce que nous sommes</span>
+        <span class="en">What we are</span>
+      </p>
+      <h2 class="titre-section">
+        <span class="fr">Un lieu, trois univers</span>
+        <span class="en">One place, three worlds</span>
+      </h2>
+      <p class="sous-titre" style="margin-bottom: 56px;">
+        <span class="fr">Le Castan, c'est un bar que l'on retrouve avec plaisir, une brasserie que l'on quitte à regret, et une cave que l'on explore avec curiosité.</span>
+        <span class="en">Le Castan is a bar you return to with pleasure, a brasserie you leave reluctantly, and a cellar you explore with curiosity.</span>
+      </p>
+      <div class="ornement"><span>✦</span></div>
+      <div class="piliers">
+        <div class="pilier">
+          <div class="pilier-icone" aria-hidden="true">🍽</div>
+          <h3 class="pilier-titre">
+            <span class="fr">Brasserie</span>
+            <span class="en">Brasserie</span>
+          </h3>
+          <p class="pilier-texte">
+            <span class="fr">Une cuisine généreuse et honnête. Salades, planches, croque-monsieur maison à la parisienne. Des classiques bien faits.</span>
+            <span class="en">Generous and honest cooking. Salads, sharing boards, homemade croque-monsieur. Classics done right.</span>
+          </p>
+        </div>
+        <div class="pilier">
+          <div class="pilier-icone" aria-hidden="true">🍷</div>
+          <h3 class="pilier-titre">
+            <span class="fr">Cave &amp; Vins</span>
+            <span class="en">Wine Cellar</span>
+          </h3>
+          <p class="pilier-texte">
+            <span class="fr">Une sélection pensée : grands Bordeaux, Bourgognes, Vallée du Rhône. Des vins pour chaque envie, chaque table, chaque moment.</span>
+            <span class="en">A curated selection: great Bordeaux, Burgundy, Rhône Valley. Wines for every mood, every table, every moment.</span>
+          </p>
+        </div>
+        <div class="pilier">
+          <div class="pilier-icone" aria-hidden="true">🍦</div>
+          <h3 class="pilier-titre">
+            <span class="fr">Crêpes &amp; Glaces</span>
+            <span class="en">Crêpes &amp; Ice Cream</span>
+          </h3>
+          <p class="pilier-texte">
+            <span class="fr">Des crêpes maison et des glaces artisanales aux 22 saveurs. Pour finir un repas ou simplement céder à l'envie.</span>
+            <span class="en">House-made crêpes and artisan ice cream in 22 flavours. To end a meal or simply give in to temptation.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights photos -->
+  <div class="highlights" aria-label="Galerie">
+    <div class="hl-card">
+      <img src="images/salade.jpg" alt="Salade landaise" loading="lazy" onerror="this.style.background='#243d30';this.alt=''">
+      <div class="hl-info">
+        <p class="hl-label"><span class="fr">Brasserie</span><span class="en">Brasserie</span></p>
+        <p class="hl-nom">Salade Landaise</p>
+        <p class="hl-desc"><span class="fr">Gésiers de canard, magrets séchés, noix</span><span class="en">Duck gizzards, dried magret, walnuts</span></p>
+      </div>
+    </div>
+    <div class="hl-card">
+      <img src="images/bouteille.jpg" alt="Cave à vins" loading="lazy" onerror="this.style.background='#1a3a2e';this.alt=''">
+      <div class="hl-info">
+        <p class="hl-label"><span class="fr">Vins</span><span class="en">Wines</span></p>
+        <p class="hl-nom"><span class="fr">La Cave</span><span class="en">The Cellar</span></p>
+        <p class="hl-desc"><span class="fr">Bordeaux, Bourgogne, Rhône, Loire</span><span class="en">Bordeaux, Burgundy, Rhône, Loire</span></p>
+      </div>
+    </div>
+    <div class="hl-card">
+      <img src="images/crepe.jpg" alt="Crêpe gourmande" loading="lazy" onerror="this.style.background='#2d5041';this.alt=''">
+      <div class="hl-info">
+        <p class="hl-label"><span class="fr">Crêpes &amp; Glaces</span><span class="en">Crêpes &amp; Ice Cream</span></p>
+        <p class="hl-nom">Crêpe Daim</p>
+        <p class="hl-desc"><span class="fr">Nutella, glace Vanille, coulis caramel</span><span class="en">Nutella, Vanilla ice cream, caramel coulis</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Split : vins -->
+  <section class="split" aria-label="Notre cave">
+    <div class="split-img">
+      <img src="images/interieur.jpg" alt="Intérieur du Castan" loading="lazy">
+    </div>
+    <div class="split-body vert">
+      <p class="split-eyebrow">
+        <span class="fr">La Cave</span>
+        <span class="en">The Cellar</span>
+      </p>
+      <div class="ornement left sm"><span>✦</span></div>
+      <h2 class="split-titre">
+        <span class="fr">Des vins qui racontent Bordeaux</span>
+        <span class="en">Wines that tell the story of Bordeaux</span>
+      </h2>
+      <p class="split-corps">
+        <span class="fr">Margaux, Saint-Julien, Pessac-Léognan, Pomerol... Notre carte des vins est une promenade dans les appellations les plus remarquables du Bordelais et d'ailleurs. Des millésimes choisis avec soin, pour les connaisseurs comme pour les curieux.</span>
+        <span class="en">Margaux, Saint-Julien, Pessac-Léognan, Pomerol... Our wine list is a journey through the most remarkable appellations of Bordeaux and beyond. Carefully chosen vintages, for connoisseurs and curious minds alike.</span>
+      </p>
+      <a href="la-carte.html#vins" class="btn-contour">
+        <span class="fr">Voir la carte des vins</span>
+        <span class="en">Explore the wine list</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Split : bar ambiance -->
+  <section class="split" aria-label="L'ambiance">
+    <div class="split-body beige">
+      <p class="split-eyebrow">
+        <span class="fr">L'ambiance</span>
+        <span class="en">The atmosphere</span>
+      </p>
+      <div class="ornement left sm"><span>✦</span></div>
+      <h2 class="split-titre">
+        <span class="fr">Un bar pour s'attarder</span>
+        <span class="en">A bar to linger in</span>
+      </h2>
+      <p class="split-corps">
+        <span class="fr">Ouvert dès 10h et jusqu'à 2h du matin, Le Castan accompagne la journée bordelaise du café du matin au dernier verre. Une terrasse sur les quais, une salle chaleureuse, et l'énergie d'un bar qui ne se prend pas pour ce qu'il n'est pas.</span>
+        <span class="en">Open from 10am to 2am, Le Castan accompanies the Bordeaux day from morning coffee to the last glass. A terrace on the quays, a warm dining room, and the energy of a bar that is exactly what it is.</span>
+      </p>
+      <a href="notre-histoire.html" class="btn-or">
+        <span class="fr">Notre histoire</span>
+        <span class="en">Our story</span>
+      </a>
+    </div>
+    <div class="split-img">
+      <img src="images/cocktail.avif" alt="Bar et cocktails" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Trouver -->
+  <section aria-label="Nous trouver">
+    <div class="map-section">
+      <div class="map-infos">
+        <p class="eyebrow">
+          <span class="fr">Nous trouver</span>
+          <span class="en">Find us</span>
+        </p>
+        <h2 class="titre-section">
+          <span class="fr">Au cœur des quais</span>
+          <span class="en">On the riverfront</span>
+        </h2>
+        <ul class="infos-liste">
+          <li class="info-item">
+            <div class="info-icone" aria-hidden="true">📍</div>
+            <div class="info-body">
+              <strong><span class="fr">Adresse</span><span class="en">Address</span></strong>
+              <span>5 quai de la Douane<br>33000 Bordeaux</span>
+            </div>
+          </li>
+          <li class="info-item">
+            <div class="info-icone" aria-hidden="true">🕙</div>
+            <div class="info-body">
+              <strong><span class="fr">Horaires</span><span class="en">Opening hours</span></strong>
+              <span>
+                <span class="fr">Tous les jours de 10h à 2h</span>
+                <span class="en">Every day from 10am to 2am</span>
+              </span>
+            </div>
+          </li>
+          <li class="info-item">
+            <div class="info-icone" aria-hidden="true">📞</div>
+            <div class="info-body">
+              <strong><span class="fr">Téléphone</span><span class="en">Phone</span></strong>
+              <span><a href="tel:+33556445197" style="color:inherit;">05 56 44 51 97</a></span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="map-embed">
+        <iframe
+          src="https://maps.google.com/maps?q=5+quai+de+la+Douane,+33000+Bordeaux&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          title="Carte Le Castan"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">Castan</span>
+      <p class="footer-texte">
+        <span class="fr">5 quai de la Douane &nbsp;·&nbsp; Bordeaux &nbsp;·&nbsp; Ouvert 7j/7</span>
+        <span class="en">5 quai de la Douane &nbsp;·&nbsp; Bordeaux &nbsp;·&nbsp; Open 7 days a week</span>
+      </p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a>
+        <a href="la-carte.html"><span class="fr">La Carte</span><span class="en">Menu</span></a>
+        <a href="notre-histoire.html"><span class="fr">Notre Histoire</span><span class="en">Our Story</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
